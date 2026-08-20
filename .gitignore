@@ -1,4 +1,5 @@
 #restringir carpetas y archivos que no se suben al repositorio
 /src
 /public
+/fotos
 
